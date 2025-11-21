@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Portfolio Website</title>
+
+    <!-- Font Awesome for social icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <a href="#" class="logo">Chanchal</a>
+
+      <nav>
+        <a href="#" class="active"> Home</a>
+        <a href="#"> Services</a>
+        <a href="#"> Skills</a>
+        <a href="#"> Education</a>
+        <a href="#"> Experience</a>
+        <a href="#"> Contact</a>
+      </nav>
+    </header>
+
+    <section class="home">
+      <div class="home-img">
+        <img src="Image chan.jpg" alt="profile" />
+      </div>
+
+      <div class="home-content">
+        <h1>Hi, It's <span>Chanchal</span></h1>
+
+        <h3 class="typing-text">I'm a <span class="typed-target"></span></h3>
+
+        <p>
+          I have hands-on experience with JavaScript, along with solid skills in HTML and CSS.
+
+          I enjoy building clean and user-friendly web applications and learning new technologies to keep improving my skills. I’m passionate about working on challenging projects and collaborating with others to create useful software.
+
+          I’m always eager to connect with like-minded people and explore new opportunities in web development and software engineering.
+        </p>
+
+        <!-- ⭐ UPDATED CLICKABLE SOCIAL ICONS -->
+        <div class="social-icons">
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/chanchal-taye-565726333?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/ChanchalTaye" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <!-- X / Twitter -->
+          <a href="https://x.com/TayeChanchal?t=rSIvOAJyolv_96GBa15q7A&s=09" target="_blank">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/zhanzhal_taye/profilecard/?igsh=eDB0N3ducDBvNjd6" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+
+        <a href="#" class="btn">Hire me</a>
+      </div>
+    </section>
+
+    <!-- Typed.js CDN -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- Init Typed.js -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        new Typed(".typing-text .typed-target", {
+          strings: ["Web Developer", "Web Designer", "UI/UX Designer"],
+          typeSpeed: 75,
+          backSpeed: 45,
+          backDelay: 1400,
+          startDelay: 300,
+          loop: true,
+          smartBackspace: true,
+          showCursor: true,
+          cursorChar: "|",
+        });
+      });
+    </script>
+  </body>
+</html>
